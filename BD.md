@@ -1,5 +1,8 @@
 Voici les tables et liens entre les tables
 (navré que ce soit aussi indigeste)
+Le Style est dégueux du fait qu'il y a un adaptateur de caractères spéciaux
+Pour le voir bien, le mieux c'est d'éditer le fichier ^^
+
 
 Clé primaire chevronnées
 Clé étrangère avec #
